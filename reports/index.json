@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261206-170611-fby9",
+      "title": "Kryskàa",
+      "commanders": [
+        "Kryskàa"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-12-06T09:06:11.000Z",
+      "dateEnd": "2026-12-06T09:55:14.980Z",
+      "dateLabel": "2026/12/6 下午5:06:11 - 2026/12/6 下午5:55:14",
+      "url": "https://censoul.github.io/Censoul/?report=20261206-170611-fby9",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261205-232954-rsqn",
       "title": "S I L F",
       "commanders": [
