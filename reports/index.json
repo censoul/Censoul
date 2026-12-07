@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-212714-um08",
+      "title": "Kryskàa",
+      "commanders": [
+        "Kryskàa"
+      ],
+      "guild": {
+        "id": "51E25755-67E3-E311-BB46-80C16E7C6D65",
+        "name": "Juang Number Ten",
+        "tag": "JNT"
+      },
+      "dateStart": "2026-12-07T13:27:14.000Z",
+      "dateEnd": "2026-12-07T14:14:47.731Z",
+      "dateLabel": "2026/12/7 下午9:27:14 - 2026/12/7 下午10:14:47",
+      "url": "https://censoul.github.io/Censoul/?report=20261207-212714-um08",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261206-205223-s5rv",
       "title": "S I L F",
       "commanders": [
