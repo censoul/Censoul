@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261209-212450-5ujb",
+      "title": "Ki No Uta, S I L F",
+      "commanders": [
+        "Ki No Uta",
+        "S I L F"
+      ],
+      "guild": {
+        "id": "FFA46CED-430F-E811-81A1-12C4323DADC8",
+        "name": "Alice Ever Garden",
+        "tag": "AEG"
+      },
+      "dateStart": "2026-12-09T13:24:50.000Z",
+      "dateEnd": "2026-12-09T14:38:58.616Z",
+      "dateLabel": "2026/12/9 下午9:24:50 - 2026/12/9 下午10:38:58",
+      "url": "https://censoul.github.io/Censoul/?report=20261209-212450-5ujb",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261208-210327-2cxk",
       "title": "S I L F",
       "commanders": [
