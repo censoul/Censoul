@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-215605-qwha",
+      "title": "S I L F",
+      "commanders": [
+        "S I L F"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-12-17T13:56:05.000Z",
+      "dateEnd": "2026-12-17T14:42:27.119Z",
+      "dateLabel": "2026/12/17 下午9:56:05 - 2026/12/17 下午10:42:27",
+      "url": "https://censoul.github.io/Censoul/?report=20261217-215605-qwha",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261217-211308-fyrp",
       "title": "S I L F",
       "commanders": [
