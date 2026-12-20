@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-203410-k9ik",
+      "title": "Aiwium",
+      "commanders": [
+        "Aiwium"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-12-20T12:34:10.000Z",
+      "dateEnd": "2026-12-20T13:28:33.177Z",
+      "dateLabel": "2026/12/20 下午8:34:10 - 2026/12/20 下午9:28:33",
+      "url": "https://censoul.github.io/Censoul/?report=20261220-203410-k9ik",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 26
+      }
+    },
+    {
       "id": "20261219-205913-e78z",
       "title": "Kryskàa",
       "commanders": [
