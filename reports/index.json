@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.36.0"
   },
   "entries": [
+    {
+      "id": "20261226-210447-rwcp",
+      "title": "Kryskàa",
+      "commanders": [
+        "Kryskàa"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-12-26T13:04:47.000Z",
+      "dateEnd": "2026-12-26T14:02:05.853Z",
+      "dateLabel": "2026/12/26 下午9:04:47 - 2026/12/26 下午10:02:05",
+      "url": "https://censoul.github.io/Censoul/?report=20261226-210447-rwcp",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0.6956521739130435,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 32,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 14,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 30,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261221-212309-mdy1",
       "title": "S I L F",
