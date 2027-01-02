@@ -5,9 +5,39 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.36.0"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20270102-205434-uuh9",
+      "title": "Aqukinnmaster, Big Boss Sil",
+      "commanders": [
+        "Aqukinnmaster",
+        "Big Boss Sil"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2027-01-02T12:54:34.000Z",
+      "dateEnd": "2027-01-02T13:48:30.419Z",
+      "dateLabel": "2027/1/2 下午8:54:34 - 2027/1/2 下午9:48:30",
+      "url": "https://censoul.github.io/Censoul/?report=20270102-205434-uuh9",
+      "publishedBy": "censoul",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 33,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 43
+      }
+    },
     {
       "id": "20261226-210447-rwcp",
       "title": "Kryskàa",
